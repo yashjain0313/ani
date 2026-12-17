@@ -129,12 +129,6 @@ _Planned:_ chat UI · a `check_system_resources` run end to end.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) — and note the existing [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md). New playbooks, endpoint tests, and documentation fixes are the most useful first contributions.
 
-## Talk to the author
-
-Running Ansible at scale and curious about conversational front-ends for it — or already tried something similar? Open a GitHub Issue, or a Discussion if enabled. Playbook requests and honest security critiques are both welcome.
-
-— Vilas Wasnik, Senior Linux & DevOps Engineer · GitHub [@vilaswasnik](https://github.com/vilaswasnik)
-
 ## License
 
 MIT — see [LICENSE](LICENSE). © 2025 Vilas Wasnik.
