@@ -129,6 +129,4 @@ _Planned:_ chat UI · a `check_system_resources` run end to end.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) — and note the existing [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md). New playbooks, endpoint tests, and documentation fixes are the most useful first contributions.
 
-## License
 
-MIT — see [LICENSE](LICENSE). © 2025 Vilas Wasnik.
